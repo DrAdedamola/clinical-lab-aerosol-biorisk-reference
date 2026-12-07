@@ -3,13 +3,21 @@ title: "Clinical Laboratory Aerosol Biorisk Reference: a procedure-level BRACE s
 message: "If you use this instrument or these scores, please cite it."
 type: dataset
 authors:
-  - given-names: "Oyekunle Adedamola"
-    family-names: "Oyeniyi"
+  - given-names: "Adedamola Oyeniyi"
+    family-names: "Oyekunle"
     orcid: "https://orcid.org/0000-0002-1978-6133"
     affiliation: "Independent Researcher, Pullman, Washington, USA"
     email: "adedamolaoyekunleniyi@gmail.com"
 version: "1.1"
-date-released: "2026-10-29"
+doi: "10.5281/zenodo.24919515"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24919515"
+    description: "Concept DOI, resolves to the latest version. Cite this unless you mean a specific version."
+  - type: doi
+    value: "10.5281/zenodo.24919516"
+    description: "Version DOI for v1.1."
+date-released: "2026-12-07"
 license: CC-BY-4.0
 repository-code: "https://github.com/DrAdedamola/clinical-lab-aerosol-biorisk-reference"
 keywords:

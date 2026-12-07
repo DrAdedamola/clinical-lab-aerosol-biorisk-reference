@@ -80,7 +80,7 @@ def fig1(final):
     for sp in ("left", "bottom"): ax.spines[sp].set_color("#cccccc")
     ax.tick_params(colors=MUTED, labelsize=9)
     fig.text(0.013, 0.015, "Each point is one bench step at its primary agent profile. "
-             f"Instrument v{S['instrument_version']}, Oyeniyi OA, 2026. CC BY 4.0.",
+             f"Instrument v{S['instrument_version']}, Oyekunle AO, 2026. CC BY 4.0.",
              fontsize=7.5, color=MUTED)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(FIGS / "fig1_evidence_vs_risk.png", dpi=220)
@@ -117,7 +117,7 @@ def fig2(final):
     ax.tick_params(colors=MUTED, labelsize=9, left=False)
     fig.text(0.013, 0.015, "Letters to the right of each baseline point are the evidence "
              f"grade. Mean reduction {S['mean_rbi_reduction']} points. "
-             f"Instrument v{S['instrument_version']}, Oyeniyi OA, 2026. CC BY 4.0.",
+             f"Instrument v{S['instrument_version']}, Oyekunle AO, 2026. CC BY 4.0.",
              fontsize=7.5, color=MUTED)
     fig.tight_layout(rect=(0, 0.045, 1, 1))
     fig.savefig(FIGS / "fig2_control_effect.png", dpi=220)

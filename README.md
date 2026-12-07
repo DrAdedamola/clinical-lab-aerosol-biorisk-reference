@@ -1,7 +1,9 @@
 # Clinical Laboratory Aerosol Biorisk Reference
 
-**Status: Released v1.1, 2026-10-29.** Verified by the author. DOI pending first deposit.
+**Status: Released v1.1.** Verified by the author. Archived on Zenodo.
 Instrument version 1.1 · Supersedes v1.0, withdrawn before deposit
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919515.svg)](https://doi.org/10.5281/zenodo.24919515)
 
 An open, step-by-step evidence base and scoring reference for the bench steps of routine
 diagnostic testing that can generate infectious aerosols.
@@ -110,7 +112,24 @@ Instrument, data and documents: CC BY 4.0. Code: MIT. See `LICENSE`.
 
 ## Citation
 
-See `CITATION.cff`. A DOI will be minted on first release and added here.
+> Oyekunle AO. *Clinical Laboratory Aerosol Biorisk Reference: a procedure-level
+> BRACE scoring instrument, reference scores and evidence map.* v1.1. Zenodo; 2026.
+> doi:[10.5281/zenodo.24919515](https://doi.org/10.5281/zenodo.24919515)
+
+Machine-readable metadata is in `CITATION.cff`.
+
+**Which DOI to use.** Zenodo mints two.
+
+| DOI | Resolves to | Use it for |
+|---|---|---|
+| [`10.5281/zenodo.24919515`](https://doi.org/10.5281/zenodo.24919515) | always the latest version | a CV, a reference list, anywhere you mean "this work" |
+| [`10.5281/zenodo.24919516`](https://doi.org/10.5281/zenodo.24919516) | v1.1 specifically | reproducing a result against the exact version it came from |
+
+**On the author's name.** The family name is **Oyekunle**, written first in the
+full name. The byline form is *Oyekunle Adedamola Oyeniyi*; the inverted citation
+form is *Oyekunle, Adedamola Oyeniyi*, abbreviating to **Oyekunle AO**. Releases
+before 2026-12-06 split this incorrectly as family name *Oyeniyi*, and any
+citation of the form "Oyeniyi OA" refers to this same author and work.
 
 ## Author
 
