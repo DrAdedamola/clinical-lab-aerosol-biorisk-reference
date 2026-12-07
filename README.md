@@ -125,6 +125,17 @@ Machine-readable metadata is in `CITATION.cff`.
 | [`10.5281/zenodo.24919515`](https://doi.org/10.5281/zenodo.24919515) | always the latest version | a CV, a reference list, anywhere you mean "this work" |
 | [`10.5281/zenodo.24919516`](https://doi.org/10.5281/zenodo.24919516) | v1.1 specifically | reproducing a result against the exact version it came from |
 
+**The technical report is deposited separately**, as a technical note with its own
+DOI, because it is a distinct work rather than a version of this dataset:
+
+> Oyekunle AO. *Aerosol-generating steps in routine clinical laboratory testing:
+> a procedure inventory and evidence brief.* Zenodo; 2026.
+> doi:[10.5281/zenodo.24921233](https://doi.org/10.5281/zenodo.24921233)
+
+Cite the dataset for the instrument, the scores and the data; cite the report for
+the inventory, the assembled measurements and the survey items. The two records
+are linked on Zenodo, so either one leads to the other.
+
 **On the author's name.** The family name is **Oyekunle**, written first in the
 full name. The byline form is *Oyekunle Adedamola Oyeniyi*; the inverted citation
 form is *Oyekunle, Adedamola Oyeniyi*, abbreviating to **Oyekunle AO**. Releases

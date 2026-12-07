@@ -5,7 +5,26 @@ a procedure inventory and evidence brief**
 
 Oyekunle Adedamola Oyeniyi · ORCID 0000-0002-1978-6133
 
-`brief.pdf` is the compiled report, 11 pages, two-column.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921233.svg)](https://doi.org/10.5281/zenodo.24921233)
+
+`brief.pdf` is the compiled report, 11 pages, two-column. Published on Zenodo
+2026-12-07 as a technical note.
+
+## Citation
+
+> Oyekunle AO. *Aerosol-generating steps in routine clinical laboratory testing:
+> a procedure inventory and evidence brief.* Zenodo; 2026.
+> doi:[10.5281/zenodo.24921233](https://doi.org/10.5281/zenodo.24921233)
+
+| DOI | Resolves to |
+|---|---|
+| [`10.5281/zenodo.24921233`](https://doi.org/10.5281/zenodo.24921233) | concept — always the latest version of this report |
+| [`10.5281/zenodo.24921235`](https://doi.org/10.5281/zenodo.24921235) | version 1.0 specifically |
+
+The record carries `isDerivedFrom` relations to the underlying dataset
+([10.5281/zenodo.24919515](https://doi.org/10.5281/zenodo.24919515)), so a reader
+who finds the report can reach the instrument, the scored data and the code
+behind every figure in it.
 
 ## What this is, and how it differs from the preprint
 
